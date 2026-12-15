@@ -1,0 +1,81 @@
+{
+  "runs": 50,
+  "attacks": {
+    "none": {
+      "hostile_frames_accepted": 0,
+      "lost_frames_delivered_late": 0,
+      "missions_with_alert": 1,
+      "median_first_alert_s": 373,
+      "alert": [
+        "authentication"
+      ],
+      "false_alerts_before_attack": 1,
+      "delivered_percent": 90.0
+    },
+    "forge": {
+      "hostile_frames_accepted": 0,
+      "lost_frames_delivered_late": 0,
+      "missions_with_alert": 50,
+      "median_first_alert_s": 8,
+      "alert": [
+        "authentication"
+      ],
+      "false_alerts_before_attack": 1,
+      "delivered_percent": 89.9
+    },
+    "modify": {
+      "hostile_frames_accepted": 0,
+      "lost_frames_delivered_late": 0,
+      "missions_with_alert": 50,
+      "median_first_alert_s": 8,
+      "alert": [
+        "authentication"
+      ],
+      "false_alerts_before_attack": 1,
+      "delivered_percent": 30.0
+    },
+    "replay": {
+      "hostile_frames_accepted": 0,
+      "lost_frames_delivered_late": 1749,
+      "missions_with_alert": 50,
+      "median_first_alert_s": 3,
+      "alert": [
+        "replay"
+      ],
+      "false_alerts_before_attack": 1,
+      "delivered_percent": 90.1
+    },
+    "reflect": {
+      "hostile_frames_accepted": 0,
+      "lost_frames_delivered_late": 0,
+      "missions_with_alert": 50,
+      "median_first_alert_s": 10,
+      "alert": [
+        "wrong kind"
+      ],
+      "false_alerts_before_attack": 1,
+      "delivered_percent": 90.0
+    },
+    "jam": {
+      "hostile_frames_accepted": 0,
+      "lost_frames_delivered_late": 0,
+      "missions_with_alert": 50,
+      "median_first_alert_s": 30,
+      "alert": [
+        "silence"
+      ],
+      "false_alerts_before_attack": 1,
+      "delivered_percent": 30.0
+    }
+  },
+  "overhead": {
+    "AES-GCM, 16-byte tag": {
+      "frame_bytes": 34,
+      "seconds_at_100_bps": 2.72
+    },
+    "AES-CCM, 8-byte tag": {
+      "frame_bytes": 26,
+      "seconds_at_100_bps": 2.08
+    }
+  }
+}
